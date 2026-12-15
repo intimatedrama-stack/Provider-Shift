@@ -1,0 +1,30 @@
+{
+  "name": "shift",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "NODE_ENV=production next build && node -e \"const fs=require('fs'); if(fs.existsSync('.next/static')) fs.cpSync('.next/static','.next/standalone/.next/static',{recursive:true}); if(fs.existsSync('public')) fs.cpSync('public','.next/standalone/public',{recursive:true});\"",
+    "start": "HOSTNAME=0.0.0.0 PORT=${PORT:-3000} node .next/standalone/server.js",
+    "lint": "eslint .",
+    "test": "node --experimental-strip-types --test src/lib/triage.test.ts src/lib/people.test.ts src/lib/inbox.test.ts src/lib/calendar.test.ts src/lib/session.test.ts src/lib/assistant.test.ts src/lib/outcall.test.ts src/lib/sample.test.ts src/lib/phone.test.ts src/server/guard.test.ts src/server/runtime-store.test.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "twilio": "^6.4.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.6",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,5 @@
+## Copy to local.properties (gitignored) on the machine that builds the APK.
+## macOS Android Studio default:
+# sdk.dir=/Users/YOU/Library/Android/sdk
+## Linux:
+# sdk.dir=/home/YOU/Android/Sdk

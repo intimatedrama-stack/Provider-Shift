@@ -1,0 +1,12 @@
+{
+  "folders": [
+    { "name": "Shift", "path": "." },
+    { "name": "Android", "path": "android" }
+  ],
+  "settings": {
+    "files.exclude": {
+      "android/.gradle": true,
+      "android/**/build": true
+    }
+  }
+}

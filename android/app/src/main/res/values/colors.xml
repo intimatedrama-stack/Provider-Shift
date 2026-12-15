@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shift_bg">#FCFCFC</color>
+    <color name="shift_ink">#141414</color>
+    <color name="shift_accent">#2778C1</color>
+</resources>
